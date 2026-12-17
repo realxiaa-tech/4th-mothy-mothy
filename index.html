@@ -203,6 +203,25 @@
 
     .flower { color: #c9779e; font-size: 1.25rem; letter-spacing: .45em; }
 
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      width: min(100%, 500px);
+      margin: 24px auto 0;
+    }
+
+    .photo-gallery img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      border: 5px solid white;
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: center 28%;
+      box-shadow: 0 9px 24px #68475a24;
+    }
+
     .video-wrap {
       position: relative;
       overflow: hidden;
@@ -271,6 +290,8 @@
       .page { padding: 32px 16px; }
       .balloon-stage { margin-top: 20px; }
       .poster { border-radius: 22px; }
+      .photo-gallery { gap: 10px; }
+      .photo-gallery img { border-width: 4px; border-radius: 12px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -296,6 +317,10 @@
         <h2 id="poster-title">You make life a little more beautiful.</h2>
         <p class="poster-copy">Here’s a little reminder that you are loved, appreciated, and always worth celebrating. I hope this makes you smile. 💕</p>
         <div class="flower" aria-hidden="true">✿ ✧ ✿</div>
+        <div class="photo-gallery" aria-label="Favorite photos together">
+          <img src="image4.jpg" alt="A close-up selfie together" loading="lazy">
+          <img src="image5.jpg" alt="A selfie together with a heart gesture" loading="lazy">
+        </div>
         <div class="video-wrap">
           <iframe
             src="https://www.youtube-nocookie.com/embed/rtOvBOTyX00?rel=0"
